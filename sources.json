@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-20 04:04 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-20 04:06 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -30,6 +30,11 @@
     {
       "name": "最大",
       "url": "http://zuidazy.me/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "杏吧",
+      "url": "https://json.xingba222.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -78,6 +83,11 @@
       "isAdult": false
     },
     {
+      "name": "辣椒",
+      "url": "https://apilj.com/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
       "name": "速播",
       "url": "https://subocj.com/api.php/provide/vod/",
       "isAdult": false
@@ -98,19 +108,9 @@
       "isAdult": false
     },
     {
-      "name": "杏吧",
-      "url": "https://json.xingba222.com/api.php/provide/vod",
-      "isAdult": true
-    },
-    {
-      "name": "辣椒",
-      "url": "https://apilj.com/api.php/provide/vod/",
-      "isAdult": true
-    },
-    {
       "name": "鲨鱼",
       "url": "https://shayuapi.com/api.php/provide/vod/",
-      "isAdult": true
+      "isAdult": false
     }
   ],
   "liveSources": [
