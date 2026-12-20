@@ -48,7 +48,7 @@ WORKERS = int(os.environ.get("PROBE_WORKERS", "16"))
 OUT = os.environ.get("OUT_FILE", "sources.json")
 
 # "1" = 直接剔除成人源；默认 "0" = 保留并打 isAdult 标记
-FILTER_ADULT = os.environ.get("FILTER_ADULT", "0") == "1"
+FILTER_ADULT = os.environ.get("FILTER_ADULT", "0") == "0"
 
 # ─────────────────── 点播源（Apple CMS 采集站）───────────────────
 
