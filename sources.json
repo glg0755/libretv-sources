@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-24 11:15 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-25 11:25 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -60,11 +60,6 @@
     {
       "name": "爱奇艺",
       "url": "https://iqiyizyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "百度云",
-      "url": "https://api.apibdzy.com/api.php/provide/vod",
       "isAdult": false
     },
     {
