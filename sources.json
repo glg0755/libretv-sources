@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2027-01-01 12:22 UTC 实测）",
+  "name": "LibreTV 自动源列表（2027-01-02 11:12 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -60,6 +60,11 @@
     {
       "name": "爱奇艺",
       "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "猫眼",
+      "url": "https://api.maoyanapi.top/api.php/provide/vod",
       "isAdult": false
     },
     {
